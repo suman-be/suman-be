@@ -66,6 +66,13 @@ A multilingual, multitenant auction platform with real-time bidding and virtual-
 
 `.NET` `C#` `PostgreSQL` `EF Core` `WebSocket` `REST` `Docker` `Kubernetes` `Azure`
 
+### 🧩 [Rubik's Cube Solver](https://github.com/suman-be/rubiks-cube-solver)
+A C# library that models and solves a 3×3 Rubik's Cube, created for a Data Structures and Algorithms course.
+- Implements iterative deepening, bidirectional search and IDA* with a corner pattern database
+- Compares the solvers' speed and memory use; includes solver notes and benchmark results
+
+`C#` `.NET 10` `Algorithms` `xUnit`
+
 ### 🎬 [HowestPrime: Distributed Cinema Application](https://github.com/Howest-Prime)
 A distributed cinema platform with a companion Android app.
 - Microservices designed with Clean Architecture, DDD and event-driven communication
