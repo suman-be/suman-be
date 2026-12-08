@@ -1,25 +1,16 @@
 # Hi, I'm Suman Adhikari 👋
 
-Final-year **Applied Computer Science** student at [Howest](https://www.howest.be) who enjoys backend development, distributed systems and cloud-native software.
+Final-year Applied Computer Science student at [Howest](https://www.howest.be) in Bruges, Belgium, with a focus on .NET backend development and cloud-native systems.
 
 📍 Bruges, Belgium · 🎓 Howest University of Applied Sciences · 💼 **Looking for an internship**
 
 > [!IMPORTANT]
 > ### 🎯 I'm looking for an internship!
-> I'm a final-year student looking for a **software development internship**, especially in **backend, .NET, cloud or DevOps**.
-> I bring hands-on experience with microservices, Clean Architecture, Docker, Kubernetes and Azure, and I learn new technologies fast.
+> I'm looking for a **Software Engineering Internship from 8 February to 21 May 2027**.
 >
 > 📩 **Let's talk:** [s.suman2217@gmail.com](mailto:s.suman2217@gmail.com) · [LinkedIn](https://linkedin.com/in/adhikarisuman-be)
 
 ---
-
-## 🚀 About me
-
-- 🔭 I'm currently building a **multitenant online auction platform** with real-time bidding and virtual-currency wallets
-- 🏗️ I like designing scalable backends with **Clean Architecture, DDD and event-driven microservices**
-- ☁️ I containerize and ship with **Docker, Kubernetes, Azure and GitHub Actions**
-- 🧩 I enjoy hard problems and picking up new technologies quickly
-- 🌍 I speak Nepali (native), English and Dutch
 
 ## 🛠️ Tech stack
 
@@ -37,6 +28,7 @@ Final-year **Applied Computer Science** student at [Howest](https://www.howest.b
 ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
 ![Entity Framework Core](https://img.shields.io/badge/EF_Core-512BD4?logo=dotnet&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&logoColor=white)
 
 **Data and messaging**
@@ -57,43 +49,57 @@ Final-year **Applied Computer Science** student at [Howest](https://www.howest.b
 
 ## 📌 Featured projects
 
-### 🔨 Multitenant Online Auction Platform *(in development)*
-A multilingual, multitenant auction platform with real-time bidding and virtual-currency wallets.
-- Scalable .NET backend built with Clean Architecture (Ports & Adapters) and PostgreSQL
-- Secure auction workflows: atomic wallet transactions, concurrency handling and anti-sniping
-- Tenant isolation, role-based access control and localized UX
-- Image uploads to Azure Blob Storage; Docker + Kubernetes; CI/CD with GitHub Actions
+### 🎬 [HowestPrime](https://github.com/Howest-Prime): distributed cinema application (solo)
 
-`.NET` `C#` `PostgreSQL` `EF Core` `WebSocket` `REST` `Docker` `Kubernetes` `Azure`
+Backend microservices, web frontend, Android app and cloud infrastructure.
+
+- Services communicate through events over RabbitMQ to stay loosely coupled, with eventual consistency as the trade-off
+- Hardest part: keeping data consistent when each service owns its database. I studied the Outbox and Saga patterns to make it more reliable
+- Each service is structured with DDD and Clean Architecture
+- Deployed to Azure Container Apps, provisioned with Terraform, built and deployed with GitHub Actions
+- Android client in Kotlin with Jetpack Compose
+
+`.NET` `TypeScript` `Kotlin` `PostgreSQL` `MongoDB` `RabbitMQ` `Docker` `Terraform` `Azure` `GitHub Actions`
+
+### 🔨 Multitenant online auction platform (team project, in development)
+
+I work on both the .NET backend and the React frontend.
+
+- Optimistic concurrency on wallet balances prevents double-spending when bids arrive at the same moment
+- Anti-sniping logic extends an auction when a bid arrives in its final second
+- Tenant isolation and role-based access control with Clean Architecture, PostgreSQL and EF Core
+- Real-time bidding over WebSocket
+
+`.NET` `C#` `React` `PostgreSQL` `EF Core` `WebSocket` `REST` `Docker` `GitHub Actions`
 
 ### 🧩 [Rubik's Cube Solver](https://github.com/suman-be/rubiks-cube-solver)
+
 A C# library that models and solves a 3×3 Rubik's Cube, created for a Data Structures and Algorithms course.
+
 - Implements iterative deepening, bidirectional search and IDA* with a corner pattern database
-- Compares the solvers' speed and memory use; includes solver notes and benchmark results
+- Compares the solvers' speed and memory use, with solver notes and benchmark results
 
-`C#` `.NET 10` `Algorithms` `xUnit`
+`C#` `.NET 10` `xUnit`
 
-### 🎬 [HowestPrime: Distributed Cinema Application](https://github.com/Howest-Prime)
-A distributed cinema platform with a companion Android app.
-- Microservices designed with Clean Architecture, DDD and event-driven communication
-- Containerized with Docker and Kubernetes, deployed to Azure with Terraform
-- Automated CI/CD pipelines with GitHub Actions
+### 🌊 Adria 2084: startup concept (team of 5)
 
-`.NET` `TypeScript` `Kotlin` `Jetpack Compose` `PostgreSQL` `MongoDB` `RabbitMQ` `Terraform`
+- Built both the C# backend and the Vue.js frontend of the proof of concept, with APIs documented in OpenAPI
+- Wrote the business case and financial model for the startup pitch
+- Modelled the solution with C4 diagrams, an ERD, user stories and UX wireframes
 
-### 🌊 Adria 2084: Back to Adria Startup Concept
-A team-built full-stack proof of concept for a startup idea.
-- Architecture designed with C4 diagrams, ERD, user stories and UX wireframes
-- Business case and financial model alongside the software
+`Vue.js` `C#` `OpenAPI` `GitLab`
 
-`Vue.js` `C#` `OpenAPI` `AsyncAPI` `GitLab`
+### 💎 Splendor: multiplayer web game (team of 6)
 
-### 💎 Splendor: Full-Stack Web Game
-A multiplayer web version of the board game Splendor, built as a team.
-- Game logic, player management, token handling, card purchases and multiplayer sessions
-- Responsive, interactive UI in vanilla JavaScript
+- Built most of the Java game engine: turn logic, player management, token handling, card purchases and multiplayer sessions
+- Built the vanilla JavaScript frontend, with DOM updates driven by the engine's state
 
 `Java` `JavaScript` `HTML` `CSS`
+
+## 🧭 Also
+
+- **Architecture:** Clean Architecture (Ports & Adapters), DDD, microservices, event-driven design, REST, WebSocket, OpenAPI, AsyncAPI
+- **Spoken languages:** Nepali (native), English, Dutch
 
 ## 📫 Get in touch
 
